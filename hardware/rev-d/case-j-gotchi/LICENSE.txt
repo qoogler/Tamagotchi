@@ -1,0 +1,6 @@
+J-Gotchi case and button caps by Orel Elimelech
+Licensed under CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International)
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Personal and non-commercial use only, with credit. Commercial use is not permitted.
+This applies to the files in this folder only. The firmware stays under the repository license (GPLv2).
